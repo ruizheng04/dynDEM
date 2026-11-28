@@ -1,0 +1,49 @@
+{
+  "seed": 20261003,
+  "dt_us": 0.1,
+  "ramp_us": 20.0,
+  "amplitude_um": 2.0,
+  "ell_mm": 0.5,
+  "material": {
+    "E_pa": 32000000000.0,
+    "nu": 0.2,
+    "density_kg_m3": 2450.0,
+    "gc_n_m": 3.0,
+    "residual_stiffness": 1e-07
+  },
+  "network": {
+    "degree": 5,
+    "width_scale": 1.0,
+    "fixed_root": true,
+    "moving_tip": true,
+    "side": true
+  },
+  "training": {
+    "updates": 400,
+    "trained_rounds": 3,
+    "learning_rate": 1e-05,
+    "objective_scale": 1000000.0
+  },
+  "mesh": {
+    "scale": 1.5,
+    "initial_refinement": "tip",
+    "adaptive": true,
+    "node_cap": 180000,
+    "max_passes": 6
+  },
+  "solver": {
+    "route": "ritz_trained_increment",
+    "round_cap": 20,
+    "coupling_limit": 0.0001,
+    "rank_cutoff": 1e-12,
+    "phase_max_iter": 600,
+    "phase_multiplier_rtol": 1e-14,
+    "energy_policy": "record"
+  },
+  "resources": {
+    "threads": 2,
+    "wall_hours": 0.25,
+    "stop_at_completion": false,
+    "maximum_until_us": 60.0
+  }
+}
