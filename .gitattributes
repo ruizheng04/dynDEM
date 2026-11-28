@@ -1,0 +1,2 @@
+# Preserve the original bytes of source-locked files and checkpoint metadata.
+* -text

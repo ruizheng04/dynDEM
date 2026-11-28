@@ -1,0 +1,14 @@
+{
+  "units": "SI",
+  "lame_lambda_Pa": 8880000000.0,
+  "lame_mu_Pa": 13330000000.0,
+  "density_kg_m3": 2450.089336642191,
+  "dt_s": 1e-07,
+  "residual_stiffness": 5e-05,
+  "gc_J_m2": 3.0,
+  "ell_m": 0.00025,
+  "chebyshev_degree": 5,
+  "global_width": 160,
+  "local_width": 32,
+  "hidden_layers": 3
+}

@@ -1,0 +1,31 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Generated run outputs and temporary data
+outputs/
+runs/
+results/
+results_*/
+SCRATCH/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npy
+*.npz
+!benchmarks/sent/assets/sent_native_geometry.npz
+!benchmarks/kalthoff_winkler/assets/mesh.npz
+!benchmarks/multiple_cracks_mc4/assets/gc_pixels.npz
+*.vtk
+*.vtu
+*.pvd
+*.log
+*.jsonl
+*.lock
+*.pending*
+.env
+
+*.tmp
